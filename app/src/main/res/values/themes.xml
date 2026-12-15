@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PZ10_Galli_PR25107" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF6A1B9A</item>
+        <item name="android:navigationBarColor">#FF6A1B9A</item>
+    </style>
+</resources>
